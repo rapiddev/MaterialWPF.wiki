@@ -1,1 +1,1 @@
-Welcome to the MaterialWPF wiki!
+![Material WPF Demo App - Dashboard](https://user-images.githubusercontent.com/13592821/111670208-de4ac700-8817-11eb-9bd3-1505d4f14ae8.jpg)
